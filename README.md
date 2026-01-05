@@ -1,61 +1,72 @@
-<<<<<<< HEAD
+# HireBotics
 
-## How can I edit this code?
+**HireBotics** is an AI-powered interview and smart hiring platform that streamlines recruitment for both candidates and HR professionals. It combines intelligent interview analysis, job alerts, and an intuitive HR dashboard for seamless hiring processes.
 
-There are several ways of editing your application.
+---
 
-**Use Lovable**
+## Table of Contents
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/bf87d991-a387-421f-a115-d806cac3dd5c) and start prompting.
+- [Overview](#overview)  
+- [Features](#features)  
+  - [Candidate Portal](#candidate-portal)  
+  - [HR Portal](#hr-portal)  
+- [Technologies Used](#technologies-used)  
+- [Installation](#installation)  
+- [Getting Started](#getting-started)  
+- [Contributing](#contributing)  
+- [License](#license)  
 
-Changes made via Lovable will be committed automatically to this repo.
+---
 
-**Use your preferred IDE**
+## Overview
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+HireBotics provides a comprehensive recruitment experience:
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+- **For Candidates:** Take proctored AI-assisted interviews, receive instant interview analysis, generate questions from resumes, check ATS (Applicant Tracking System) scores, and get notified about interview calls, rejections, or job alerts.  
+- **For HR:** Manage recruitment via a dashboard, create and post hiring opportunities, view candidates who applied, and track ongoing job posts.
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+## Features
+
+### Candidate Portal
+
+- Dashboard with personalized overview  
+- Proctored interview with real-time warning system  
+- AI-powered interview analysis  
+- Resume-based question generation  
+- ATS score checking  
+- Job alerts page showing recent hirings  
+- Notifications for interview calls and rejections  
+
+### HR Portal
+
+- Dashboard for hiring management  
+- Create job posts and manage existing posts  
+- View candidate lists for specific positions  
+- Track active and past job posts  
+
+---
+
+## Technologies Used
+
+- **Frontend:** Vite, React, TypeScript, Tailwind CSS, shadcn-ui  
+- **Backend & Cloud:** Firebase (Authentication, Firestore, Cloud Storage)  
+- **AI & Machine Learning:** Google Gemini API, custom ML models  
+- **Other Tools:** Node.js, npm  
+
+---
+
+## Installation
+
+To run the project locally, ensure you have Node.js and npm installed. You can use [nvm](https://github.com/nvm-sh/nvm#installing-and-updating) for managing Node versions.
+
+```bash
+# Step 1: Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+# Step 2: Install dependencies
+npm install
 
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Step 4: Start the development server
 npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-=======
-# TechSprint.Project
->>>>>>> 6f58b10c6cbf44c79b8303e9f0a79c1166fe4dd2
